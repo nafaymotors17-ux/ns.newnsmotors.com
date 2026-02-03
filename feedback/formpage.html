@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Feedback - NS FORWARDING PTY LTD</title>
+        <!-- Latest compiled and minified CSS -->
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" >
+        <!-- Optional theme -->
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css" >
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+        <link rel="stylesheet" href="form.css" >
+        <script src="form.js"></script>
+    </head>
+    <body>
+        <div class="container">
+            <div class="imagebg"></div>
+            <div class="row " style="margin-top: 50px">
+                <div class="col-md-6 col-md-offset-3 form-container">
+				<div style="width:100%;"><img src="images/logo.png" width="450px" height="350px" style="float:center;"/></div>
+                    <h2>Feedback</h2> 
+                    <p> We are going to launch our all new automated system to assist you best to make our system maximum efficient we need your feedback to so we can add
+all your required services in our system therefor we want to learn about your feedback:					</p>
+                    <form role="form" method="post" id="reused_form">
+					<div class="row">
+                            <div class="col-sm-6 form-group">
+                                <label for="name"> Company Name:</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="col-sm-6 form-group">
+                                <label for="contactname"> Contact Person Name:</label>
+                                <input type="text" class="form-control" id="contactname" name="contactname" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-12 form-group">
+                                <label>What you think about the delivery of Documents</br>BL,Arrival Notice,Invoice,Release Etc?</label>
+                                <p>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="delivery" id="radio_delivery" value="bad" >
+                                        Bad 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="delivery" id="radio_delivery" value="average" >
+                                        Average 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="delivery" id="radio_delivery" value="good" >
+                                        Good 
+                                    </label>
+                                </p>
+                            </div>
+							<div class="col-sm-12 form-group">
+                                <label>What you think about the delivery of information</br>ETA,Transport Plan Changes,Complaint Resolve Etc?</label>
+                                <p>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="info" id="radio_info" value="bad" >
+                                        Bad 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="info" id="radio_info" value="average" >
+                                        Average 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="info" id="radio_info" value="good" >
+                                        Good 
+                                    </label>
+                                </p>
+                            </div>
+							<div class="col-sm-12 form-group">
+                                <label>What you think about the clearity of charges or information</br> on invoice & arrival notice?</label>
+                                <p>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="invoice" id="radio_invoice" value="bad" >
+                                        Bad 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="invoice" id="radio_invoice" value="average" >
+                                        Average 
+                                    </label>
+                                    <label class="radio-inline">
+                                        <input type="radio" name="invoice" id="radio_invoice" value="good" >
+                                        Good 
+                                    </label>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-12 form-group">
+                                <label for="comments"> Tell us your suggetion in details:</label>
+                                <textarea class="form-control" type="textarea" name="comments" id="comments" placeholder="Your Comments" maxlength="6000" rows="7"></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-sm-12 form-group">
+                                <button type="submit" class="btn btn-lg btn-primary btn-block" style="background-color:00B9EF;">Post </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="success_message" style="width:100%; height:100%; display:none; "> <h3>Posted your feedback successfully!</h3> </div>
+                    <div id="error_message" style="width:100%; height:100%; display:none; "> <h3>Error</h3> Sorry there was an error sending your form. </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,28 @@
+.dash-table{
+    width:100%;
+    border-collapse:collapse;
+}
+.dash-table td{
+    background-color: #bbbbbb52;
+border:1px solid white;
+}
+.dash-table a{
+    font-weight:bold;
+    text-decoration:none;
+    color:black;
+}
+.table-nopadd{
+width:100%;
+border-collapse:collapse;
+}
+.table-nopadd td{
+    padding:0px;
+    background-color: #bbbbbb52;
+border:1px solid white;
+}
+.mouseover:hover{
+background-color:yellow;
+}
+.fontsize-xsmall{
+    font-size:x-small;
+}
